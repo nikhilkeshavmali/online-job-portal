@@ -66,7 +66,7 @@ job-portal/
 
 ⚙️ Installation & Setup
 1️⃣ Clone the repository
-git clone https://github.com/nikhilkeshavmali/job-portal.git
+git clone https://github.com/nikhilkeshavmali/online-job-portal
 cd job-portal
 
 2️⃣ Install dependencies
