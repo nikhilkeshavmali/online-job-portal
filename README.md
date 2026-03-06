@@ -1,102 +1,44 @@
-🚀 Job Portal Career Management System
+🧑‍💻 Job Portal Career Management System
 
-A modern Job Portal Web Application built using React, Vite, Tailwind CSS, and Firebase where users can explore job opportunities, apply filters, and find suitable careers easily.
+A modern Job Portal Web Application built with React, Vite, Tailwind CSS, and Firebase, where users can browse jobs, filter by criteria, and apply for opportunities. This project demonstrates real-world full-stack concepts like UI design, state management, Firebase integration, and dynamic filtering.
 
-This project demonstrates real-world frontend + backend integration, including:
+📌 Features
 
-Dynamic job listings
+✅ Browse job listings from Firebase Firestore
+✅ Filter jobs by:
 
-Firebase database integration
+Job Role
 
-Search & filtering system
+Job Type (Full-time, Part-time, Internship, Remote)
 
-Responsive UI design
+Location (In-Office, Remote, Hybrid)
 
-🌐 Live Features
+Experience level
 
-✨ Browse job listings from Firebase Firestore
-✨ Filter jobs based on multiple criteria
-✨ Responsive UI for all screen sizes
-✨ Real-time database integration
-✨ Clean component-based React architecture
+✅ Real-time data fetching from Firebase
+✅ Responsive UI using Tailwind CSS
+✅ Dynamic job cards with posted date calculation
+✅ Clean and scalable React component structure
 
-🖼️ Project Preview
+🛠️ Tech Stack
 
-(You can add screenshots here later)
+Frontend:
 
-/screenshots
-   homepage.png
-   jobcards.png
-   filters.png
+React.js
 
-Example:
+Vite
 
-![Homepage](screenshots/homepage.png)
-⚡ Features
-🔎 Job Filtering System
+Tailwind CSS
 
-Users can filter jobs by:
+Day.js
 
-🧑‍💻 Job Role
+Backend / Database:
 
-📍 Location
+Firebase Firestore
 
-Remote
+Tools:
 
-Hybrid
-
-In-Office
-
-💼 Job Type
-
-Full Time
-
-Part Time
-
-Internship
-
-📊 Experience Level
-
-📦 Dynamic Job Cards
-
-Each job card displays:
-
-Company Name
-
-Job Title
-
-Skills Required
-
-Experience Level
-
-Job Type
-
-Posted Date
-
-Posted date is dynamically calculated using Day.js.
-
-🛠 Tech Stack
-🎨 Frontend
-
-⚛️ React.js
-
-⚡ Vite
-
-🎨 Tailwind CSS
-
-📅 Day.js
-
-🔥 Backend / Database
-
-Firebase
-
-Firestore Database
-
-🧰 Development Tools
-
-Git
-
-GitHub
+Git & GitHub
 
 npm
 
@@ -121,32 +63,32 @@ job-portal/
 ├── tailwind.config.js
 ├── vite.config.js
 └── README.md
+
 ⚙️ Installation & Setup
-1️⃣ Clone the Repository
+1️⃣ Clone the repository
 git clone https://github.com/nikhilkeshavmali/online-job-portal
-2️⃣ Navigate to Project Folder
 cd job-portal
-3️⃣ Install Dependencies
+
+2️⃣ Install dependencies
 npm install
-4️⃣ Run the Project
+
+3️⃣ Run the project
 npm run dev
 
-App will run at:
+
+The app will run at:
 
 http://localhost:5173/
+
 🔥 Firebase Setup
-1️⃣ Create Firebase Project
 
-Go to Firebase Console and create a project.
+Create a Firebase project
 
-2️⃣ Enable Firestore Database
+Enable Firestore Database
 
-Navigate to:
+Add your Firebase config in firebase.config.js
 
-Firebase → Firestore Database → Create Database
-3️⃣ Add Firebase Configuration
-
-Create firebase.config.js
+Example:
 
 import { initializeApp } from "firebase/app";
 import { getFirestore } from "firebase/firestore";
@@ -158,11 +100,11 @@ const firebaseConfig = {
 };
 
 const app = initializeApp(firebaseConfig);
-
 export const db = getFirestore(app);
+
 📊 Firestore Data Format
 
-Example Job Document:
+Example job document:
 
 {
   "title": "Frontend Developer",
@@ -174,42 +116,24 @@ Example Job Document:
   "job_link": "https://example.com",
   "postedOn": "2023-10-23"
 }
-🚀 Future Enhancements
 
-🔐 User Authentication (Login / Register)
+🌟 Future Enhancements
 
-🧑‍💼 Admin Panel to Add Jobs
-
-📑 Resume Upload Feature
-
-⭐ Bookmark Jobs
-
-📊 Advanced Search & Sorting
-
-📄 Pagination for Large Data
+🚀 User Authentication (Login/Register)
+🚀 Admin panel to add jobs
+🚀 Advanced search & sorting
+🚀 Apply job feature with resume upload
+🚀 Pagination & bookmarking jobs
 
 👨‍💻 Author
 
 Nikhil Mali
+Full Stack Developer (React, Django, Firebase)
 
-Full Stack Developer
-(React • Django • Firebase)
+📧 Email: nikhilmali27103@gmail.com
 
-📧 Email
+💻 GitHub: https://github.com/nikhilkeshavmali
 
-nikhilmali27103@gmail.com
+🔗 LinkedIn: https://www.linkedin.com/in/nikhilkeshavmali/
 
-💻 GitHub
-
-https://github.com/nikhilkeshavmali
-
-🔗 LinkedIn
-
-https://www.linkedin.com/in/nikhilkeshavmali/
-⭐ Support
-
-If you like this project:
-
-⭐ Star the repository
-🍴 Fork the project
-📢 Share with others
+⭐ If you like this project, give it a star!
